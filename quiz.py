@@ -1,9 +1,8 @@
-
 import random
 from pathlib import Path
 
 
-# Find questions.txt in the same folder as this Python file
+
 QUESTIONS_FILE = Path(__file__).with_name("questions.txt")
 
 
@@ -16,7 +15,7 @@ def get_accepted_answers(answer_text):
     ]
 
 
-# Step 2: Load questions from the text file
+
 def load_questions(path):
     questions = []
 
@@ -42,8 +41,6 @@ def load_questions(path):
 
     return questions
 
-
-# Step 3: Ask a question and check the answer
 def ask_question(q):
     print(q["question"])
 
@@ -52,7 +49,7 @@ def ask_question(q):
     return user_answer in q["answers"]
 
 
-# Step 4: Run one quiz round
+
 def run_quiz():
     try:
         questions = load_questions(QUESTIONS_FILE)
