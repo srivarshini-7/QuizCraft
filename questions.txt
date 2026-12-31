@@ -1,10 +1,16 @@
-What is the extension of a Python file?|.py,py
-Which keyword is used to define a function in Python?|def
-Which function is used to display output in Python?|print(),print
-Which data type stores True or False values?|bool,boolean
-Which symbol is used for comments in Python?|#
-Which function is used to find the length of a list?|len(),len
-Which loop is used to iterate over a sequence?|for,for loop
-Which data structure stores key-value pairs?|dictionary,dict
-Which keyword is used to check a condition?|if
-Which operator is used for equality comparison in Python?|==
+
+What is the output of print(2 + 3 * 4)?|14
+What is the output of print("Python"[0])?|P
+Which Python data type can store multiple values and can be changed after creation?|list
+What is the output of print(10 % 3)?|1
+What happens when you use print("Hi" * 3)?|HiHiHi
+Which keyword is used to create a function in Python?|def
+What is the output of print(bool(0))?|False
+Which method adds an item to the end of a list?|append()
+What is the output of print(len("Hello World"))?|11
+Which loop is commonly used when you know how many times to repeat an action?|for
+What is the output of print(5 == "5")?|False
+Which data structure stores information as key-value pairs?|dictionary,dict
+What is the output of print("hello".upper())?|HELLO
+Which keyword stops a loop immediately?|break
+What is the output of print(2 ** 4)?|16
